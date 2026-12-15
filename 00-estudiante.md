@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:** Resio Nicolas
+- **Tecnicatura:** ( Marketing Digital)
+- **Cohorte / turno:**Turno Noche
+- **Fecha:**15/12/2026
