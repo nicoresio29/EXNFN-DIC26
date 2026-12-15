@@ -1,5 +1,3 @@
-# Fuentes de investigación (Perplexity)
-
 
 # Fuentes de investigación (Perplexity)
 
